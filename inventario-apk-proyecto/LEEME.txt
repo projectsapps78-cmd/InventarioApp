@@ -1,0 +1,8 @@
+INVENTARIO - proyecto para generar el APK
+
+1. Crea un repositorio nuevo en github.com (gratis) y sube TODO el contenido de esta carpeta,
+   incluida la carpeta oculta .github.
+2. Entra a la pestaña "Actions" del repositorio. La compilacion empieza sola (tarda ~5-8 min).
+   Si no, elige "Construir APK" y pulsa "Run workflow".
+3. Al terminar, abre la ejecucion y descarga "Inventario-apk" (un zip con app-debug.apk).
+4. Pasa el APK al celular, abrelo y permite "instalar apps de origen desconocido".
